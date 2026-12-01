@@ -1,3 +1,4 @@
+
 node_modules/
 dist/
 .venv/
@@ -11,3 +12,5 @@ android/
 ios/
 public/models/
 .env.local
+.dev.vars
+.dev.vars.*
